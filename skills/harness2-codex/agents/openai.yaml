@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness² for Codex"
+  short_description: "对照验证工作流改进，防止功能退化，复用当前项目中已验证的经验"
+  default_prompt: "用 $harness2-codex 定位反复失败的原因，对照验证改进并提炼可复用的项目经验。"

@@ -1,0 +1,6 @@
+.harness2/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
